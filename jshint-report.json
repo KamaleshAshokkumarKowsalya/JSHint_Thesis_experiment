@@ -1,0 +1,233 @@
+{
+  "src/App.tsx": [
+    {
+      "line": 1,
+      "column": 53,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import HeroBanner from './components/HeroBanner.tsx'"
+    },
+    {
+      "line": 2,
+      "column": 49,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import MovieRow from './components/MovieRow.jsx'"
+    },
+    {
+      "line": 3,
+      "column": 75,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import { continueWatching, topPicks, trendingNow } from './data/movies.js'"
+    },
+    {
+      "line": 4,
+      "column": 13,
+      "message": "Expected 'from' and instead saw '{'.",
+      "code": "E021",
+      "evidence": "import type { Movie } from './types'"
+    },
+    {
+      "line": 4,
+      "column": 15,
+      "message": "Expected '(string)' and instead saw 'Movie'.",
+      "code": "E021",
+      "evidence": "import type { Movie } from './types'"
+    },
+    {
+      "line": 4,
+      "column": 20,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import type { Movie } from './types'"
+    },
+    {
+      "line": 4,
+      "column": 15,
+      "message": "Unrecoverable syntax error. (10% scanned).",
+      "code": "E041"
+    }
+  ],
+  "src/components/HeroBanner.tsx": [
+    {
+      "line": 1,
+      "column": 13,
+      "message": "Expected 'from' and instead saw '{'.",
+      "code": "E021",
+      "evidence": "import type { HeroBannerData } from '../types'"
+    },
+    {
+      "line": 1,
+      "column": 15,
+      "message": "Expected '(string)' and instead saw 'HeroBannerData'.",
+      "code": "E021",
+      "evidence": "import type { HeroBannerData } from '../types'"
+    },
+    {
+      "line": 1,
+      "column": 29,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import type { HeroBannerData } from '../types'"
+    },
+    {
+      "line": 1,
+      "column": 15,
+      "message": "Unrecoverable syntax error. (5% scanned).",
+      "code": "E041"
+    }
+  ],
+  "src/components/MovieRow.jsx": [
+    {
+      "line": 4,
+      "column": 19,
+      "message": "Unclosed regular expression.",
+      "code": "E015",
+      "evidence": "      <h3>{title}</h3>"
+    },
+    {
+      "line": 4,
+      "column": 19,
+      "message": "Unrecoverable syntax error. (17% scanned).",
+      "code": "E041"
+    }
+  ],
+  "src/data/movies.js": [
+    {
+      "line": 30,
+      "column": 2,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "]"
+    },
+    {
+      "line": 61,
+      "column": 2,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "]"
+    },
+    {
+      "line": 92,
+      "column": 2,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "]"
+    },
+    {
+      "line": 94,
+      "column": 51,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "export { trendingNow, topPicks, continueWatching }"
+    }
+  ],
+  "src/main.tsx": [
+    {
+      "line": 1,
+      "column": 35,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import { StrictMode } from 'react'"
+    },
+    {
+      "line": 2,
+      "column": 46,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import { createRoot } from 'react-dom/client'"
+    },
+    {
+      "line": 3,
+      "column": 21,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import './index.css'"
+    },
+    {
+      "line": 4,
+      "column": 28,
+      "message": "Missing semicolon.",
+      "code": "W033",
+      "evidence": "import App from './App.tsx'"
+    },
+    {
+      "line": 6,
+      "column": 43,
+      "message": "Expected an operator and instead saw '!'.",
+      "code": "E033",
+      "evidence": "createRoot(document.getElementById('root')!).render("
+    },
+    {
+      "line": 7,
+      "column": 3,
+      "message": "Expected an identifier and instead saw '<'.",
+      "code": "E030",
+      "evidence": "  <StrictMode>"
+    },
+    {
+      "line": 7,
+      "column": 4,
+      "message": "Expected ')' and instead saw 'StrictMode'.",
+      "code": "E021",
+      "evidence": "  <StrictMode>"
+    },
+    {
+      "line": 8,
+      "column": 5,
+      "message": "Expected an identifier and instead saw '<'.",
+      "code": "E030",
+      "evidence": "    <App />"
+    },
+    {
+      "line": 8,
+      "column": 5,
+      "message": "Unrecoverable syntax error. (72% scanned).",
+      "code": "E041"
+    }
+  ],
+  "src/types.ts": [
+    {
+      "line": 1,
+      "column": 8,
+      "message": "Unexpected 'type'.",
+      "code": "E024",
+      "evidence": "export type Movie = {"
+    },
+    {
+      "line": 1,
+      "column": 7,
+      "message": "Missing semicolon.",
+      "code": "E058",
+      "evidence": "export type Movie = {"
+    },
+    {
+      "line": 1,
+      "column": 12,
+      "message": "Missing semicolon.",
+      "code": "E058",
+      "evidence": "export type Movie = {"
+    },
+    {
+      "line": 3,
+      "column": 3,
+      "message": "Expected '}' to match '{' from line 1 and instead saw 'title'.",
+      "code": "E020",
+      "evidence": "  title: string"
+    },
+    {
+      "line": 3,
+      "column": 8,
+      "message": "Missing semicolon.",
+      "code": "E058",
+      "evidence": "  title: string"
+    },
+    {
+      "line": 3,
+      "column": 3,
+      "message": "Unrecoverable syntax error. (23% scanned).",
+      "code": "E041"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+.git/
+.github/
+.env
+.env.local
+.env.*.local
+*.lock
+yarn.lock
+package-lock.json
+.DS_Store
